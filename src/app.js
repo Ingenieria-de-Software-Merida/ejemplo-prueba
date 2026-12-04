@@ -14,6 +14,7 @@ const { createRoomBookingRoutes } = require('./http/roomBookingRoutes');
  *   que necesitan las rutas de cada historia.
  * @returns {import('express').Express} La aplicación, lista para escuchar o para probar.
  */
+
 function createApp(dependencies = {}) {
   const app = express();
   app.use(express.json());
